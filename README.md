@@ -231,11 +231,11 @@ All 22 KPIs are now in one Power BI dashboard with five report pages. Every card
 
 | Page | KPIs | Headline result | Screenshot |
 |---|---|---|---|
-| Warehouse efficiency | 11, 12, 20, 22 | 1.23M units out; 3.51% of stock records flagged; HYD001 has the highest branch risk score (105.13), and the ranking depends on the weights | [Page 1](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page1_warehouse_efficiency.png) |
-| Inventory health | 1, 6, 8, 9, 10, 19, 21 | Order-line stock 21,185,215 units; excess value 294,576,746,335; 33,464 units written off | [Page 2](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page2_inventory_health.png) |
-| Product | 5, 7, 18 | Revenue 22,958,987,430; class A products 81.53% of revenue; 2025 forecast 205,823 units | [Page 3](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page3_product.png) |
-| Supplier | 13 | 3,267 late orders; 17,392 orders on the promised day | [Page 4](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page4_supplier.png) |
-| Customer and billing | 2, 3, 4, 14, 15, 16, 17 | 5,497 invoices not fully paid (30.48%); 7,655 late payments; 5,804,303,957 still owed; 67 quiet customers | [Page 5](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page5_customer_and_billing.png) |
+| Warehouse efficiency | 11, 12, 20, 22 | 1.23M units out; 3.51% of stock records flagged; HYD001 has the highest branch risk score (105.13), and the ranking depends on the weights | [Page 1](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard%20page1%20warehouse%20efficiency.png) |
+| Inventory health | 1, 6, 8, 9, 10, 19, 21 | Order-line stock 21,185,215 units; excess value 294,576,746,335; 33,464 units written off | [Page 2](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard%20page2%20inventory%20health.png) |
+| Product | 5, 7, 18 | Revenue 22,958,987,430; class A products 81.53% of revenue; 2025 forecast 205,823 units | [Page 3](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard%20page3%20product.png) |
+| Supplier | 13 | 3,267 late orders; 17,392 orders on the promised day | [Page 4](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard%20page4%20supplier.png) |
+| Customer and billing | 2, 3, 4, 14, 15, 16, 17 | 5,497 invoices not fully paid (30.48%); 7,655 late payments; 5,804,303,957 still owed; 67 quiet customers | [Page 5](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard%20page5%20customer%20and%20billing.png) |
 
 Dashboard file: [Heavy Supplier Warehouse Dashboard.pbix](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/Heavy%20Supplier%20Warehouse%20Dashboard.pbix)
 
