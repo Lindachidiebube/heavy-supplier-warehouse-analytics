@@ -43,7 +43,7 @@ Warehouses and supply-chain teams often operate reactively, relying on manual re
 | 9 | Forecasting and reorder points: product demand forecast and stockout risk (KPIs 18 and 19) | Done |
 | 10 | Risk and anomaly detection: inventory movement anomalies, stock shrinkage and operational risk score (KPIs 20, 21 and 22) | Done |
 | 11 | Dashboards for all 22 KPIs in one Power BI file, and the KPI Framework Design | Done |
-| 12 | Strategy recommendations and final presentation | Planned |
+| 12 | Strategy recommendations and final presentation | Done |
 
 ## Week 1: Data exploration
 
@@ -244,6 +244,36 @@ KPI Framework Design: [KPI Framework Design.docx](https://github.com/Lindachidie
 Sprint notes: [sprint-11-notes.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/sprint_notes/sprint-11-notes.md)
 
 Notebook: [Week11 Dashboard Data Export.ipynb](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/notebooks/Week11%20Dashboard%20Data%20Export.ipynb)
+
+
+## Week 12: Strategy and final presentation
+
+Week 12 was the final week. The 22 verified KPIs were turned into recommendations on six themes, and the dashboard was turned into a short final presentation of 8 slides.
+
+| Document | What it contains |
+|---|---|
+| [Strategy and Recommendations.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/docs/Strategy%20and%20Recommendations.md) | Six themes (inventory optimisation, warehouse improvement, supplier strategy, customer retention, cost reduction and cash, operational efficiency). Each has what the results show, with the KPI named after every statement, and what to do. It also has an order of work and a Limits section |
+| [Final-Presentation.pdf](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final-Presentation.pdf) | 8 slides: the problem, how the work was done, one slide for each of the five dashboard pages, and the first action for each theme |
+| [Final-Presentation.docx](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final-Presentation.docx) | The same presentation as a Word document |
+
+**First action for each theme**
+
+| Theme | First action | KPIs |
+|---|---|---|
+| Inventory optimisation | Pause new purchase orders for all 180 product-branch pairs | 5, 8, 9, 10, 18, 19 |
+| Warehouse improvement | Record every order line in the stock ledger and reverse cancelled-order movements | 11, 12, 20, 21 |
+| Supplier strategy | Replace the stored reliability score with measured late share and real wait | 13, 19 |
+| Customer retention | Contact the 28 valuable customers who have gone quiet | 14, 15, 17 |
+| Cost reduction and cash | Collect the oldest unpaid invoices first | 3, 4, 10, 16 |
+| Operational efficiency | Review each branch by its risk profile every month | 20, 21, 22 |
+
+Order of work: first pause new purchase orders and start collecting the oldest invoices; then fix the stock ledger recording, count the physical stock once, and replace the reorder levels and the supplier score; after that contact the quiet customers and begin the monthly branch review.
+
+Limits: the stock figures are rebuilt from order records and have not been counted. No money saving is estimated, because no test for one was run. Finding no difference between groups is not proof that there is none. The branch risk ranking depends on the weights, and the quiet customer count depends on the cut-off date. The actions are directions from the data, and the owner decides which to follow and in what order.
+
+Sprint notes: [sprint-12-notes.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/sprint_notes/sprint-12-notes.md)
+
+The Week 12 results bring the strands together: stock arrives far faster than it sells and sits unsold (KPIs 1, 5, 9 and 10), cash is slow to come in, with 5,804,303,957 still owed and 88.01% of it on invoices older than a year (KPIs 3, 4 and 16), and suppliers differ in how long they take and not in how often they are late (KPI 13). The first two actions follow from this: pause buying and collect the oldest invoices.
 
 ## Data quality decisions
 
