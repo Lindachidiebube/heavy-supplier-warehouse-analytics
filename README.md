@@ -245,16 +245,15 @@ Sprint notes: [sprint-11-notes.md](https://github.com/Lindachidiebube/heavy-supp
 
 Notebook: [Week11 Dashboard Data Export.ipynb](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/notebooks/Week11%20Dashboard%20Data%20Export.ipynb)
 
-
 ## Week 12: Strategy and final presentation
 
-Week 12 was the final week. The 22 verified KPIs were turned into recommendations on six themes, and the dashboard was turned into a short final presentation of 8 slides.
+Week 12 was the final week. No new KPIs were built. The 22 verified KPIs from the earlier weeks were turned into recommendations on six themes, and the dashboard was turned into a short final presentation of 8 slides.
 
 | Document | What it contains |
 |---|---|
-| [Strategy and Recommendations.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/docs/Strategy%20and%20Recommendations.md) | Six themes (inventory optimisation, warehouse improvement, supplier strategy, customer retention, cost reduction and cash, operational efficiency). Each has what the results show, with the KPI named after every statement, and what to do. It also has an order of work and a Limits section |
-| [Final-Presentation.pdf](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final-Presentation.pdf) | 8 slides: the problem, how the work was done, one slide for each of the five dashboard pages, and the first action for each theme |
-| [Final-Presentation.docx](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final-Presentation.docx) | The same presentation as a Word document |
+| [Strategy and Recommendations.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/docs/Strategy%20and%20Recommendations.md) | Six themes (inventory optimisation, warehouse improvement, supplier strategy, customer retention, cost reduction and cash, operational efficiency). Each has what the KPI results show, with the KPI named after every statement, and what to do. It also has an order of work and a Limits section |
+| [Final Presentation.pdf](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final%20Presentation.pdf) | 8 slides: the problem, how the work was done, one slide for each of the five dashboard pages, and the first action for each theme |
+| [Final Presentation.pptx](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final%20Presentation.pptx) | The same presentation as a PowerPoint file |
 
 **First action for each theme**
 
@@ -273,7 +272,7 @@ Limits: the stock figures are rebuilt from order records and have not been count
 
 Sprint notes: [sprint-12-notes.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/sprint_notes/sprint-12-notes.md)
 
-The Week 12 results bring the strands together: stock arrives far faster than it sells and sits unsold (KPIs 1, 5, 9 and 10), cash is slow to come in, with 5,804,303,957 still owed and 88.01% of it on invoices older than a year (KPIs 3, 4 and 16), and suppliers differ in how long they take and not in how often they are late (KPI 13). The first two actions follow from this: pause buying and collect the oldest invoices.
+The Week 12 recommendations bring the strands from the earlier weeks together: stock arrives far faster than it sells and sits unsold (KPIs 1, 5, 9 and 10), cash is slow to come in, with 5,804,303,957 still owed and 88.01% of it on invoices older than a year (KPIs 3, 4 and 16), and suppliers differ in how long they take and not in how often they are late (KPI 13). The first two actions follow from this: pause buying and collect the oldest invoices.
 
 ## Data quality decisions
 
