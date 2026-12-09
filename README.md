@@ -4,7 +4,7 @@ My CadetX Virtual Internship project, completed independently as a Data Analyst.
 
 ## About me
 
-Hi, I'm **Chidiebube Linda**, a Data Analyst. I am carrying out this project on my own, from the first data check through KPIs, forecasting and dashboards to the final recommendations. The work so far uses Python, pandas, Google Colab, Google Drive and GitHub, with dbdiagram.io and Mermaid for the table diagrams.
+Hi, I'm **Chidiebube Linda**, a Data Analyst. I am carrying out this project on my own, from the first data check through KPIs, forecasting and dashboards to the final recommendations. The work so far uses Python, pandas, Google Colab, Google Drive, GitHub and Power BI, with dbdiagram.io and Mermaid for the table diagrams.
 
 Connect with me on LinkedIn: [Chidiebube Linda](https://www.linkedin.com/in/chidiebube-linda-24185b224)
 
@@ -42,7 +42,8 @@ Warehouses and supply-chain teams often operate reactively, relying on manual re
 | 8 | Customer analytics: RFM segmentation, historical customer value, customer payment risk and churn by payment behavior (KPIs 14, 15, 16 and 17) | Done |
 | 9 | Forecasting and reorder points: product demand forecast and stockout risk (KPIs 18 and 19) | Done |
 | 10 | Risk and anomaly detection: inventory movement anomalies, stock shrinkage and operational risk score (KPIs 20, 21 and 22) | Done |
-| 11 to 12 | Dashboards; strategy and final presentation | Planned |
+| 11 | Dashboards for all 22 KPIs in one Power BI file, and the KPI Framework Design | Done |
+| 12 | Strategy recommendations and final presentation | Planned |
 
 ## Week 1: Data exploration
 
@@ -223,6 +224,26 @@ Notebooks:
 - [Week10 KPI 22 Operational Risk Score.ipynb](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-10/notebooks/Week10%20KPI%2022%20Operational%20Risk%20Score.ipynb)
 
 The Week 10 results add another strand: about 3.5% of the ledger rows break the link to the order records (KPI 20), recorded adjustments are small and almost cancel out (KPI 21), and the branch risk score puts Hyderabad first but the rank depends on the weights, so the risk profile of each branch is what to read (KPI 22).
+
+## Week 11: Dashboards and KPI framework
+
+All 22 KPIs are now in one Power BI dashboard with five report pages. Every card and chart was checked against the number printed in Colab.
+
+| Page | KPIs | Headline result | Screenshot |
+|---|---|---|---|
+| Warehouse efficiency | 11, 12, 20, 22 | 1.23M units out; 3.51% of stock records flagged; HYD001 has the highest branch risk score (105.13), and the ranking depends on the weights | [Page 1](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page1_warehouse_efficiency.png) |
+| Inventory health | 1, 6, 8, 9, 10, 19, 21 | Order-line stock 21,185,215 units; excess value 294,576,746,335; 33,464 units written off | [Page 2](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page2_inventory_health.png) |
+| Product | 5, 7, 18 | Revenue 22,958,987,430; class A products 81.53% of revenue; 2025 forecast 205,823 units | [Page 3](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page3_product.png) |
+| Supplier | 13 | 3,267 late orders; 17,392 orders on the promised day | [Page 4](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page4_supplier.png) |
+| Customer and billing | 2, 3, 4, 14, 15, 16, 17 | 5,497 invoices not fully paid (30.48%); 7,655 late payments; 5,804,303,957 still owed; 67 quiet customers | [Page 5](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/dashboard_page5_customer_and_billing.png) |
+
+Dashboard file: [Heavy Supplier Warehouse Dashboard.pbix](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/dashboards/Heavy%20Supplier%20Warehouse%20Dashboard.pbix)
+
+KPI Framework Design: [KPI Framework Design.docx](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/docs/KPI%20Framework%20Design.docx)
+
+Sprint notes: [sprint-11-notes.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/sprint_notes/sprint-11-notes.md)
+
+Notebook: [Week11 Dashboard Data Export.ipynb](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-11/notebooks/Week11%20Dashboard%20Data%20Export.ipynb)
 
 ## Data quality decisions
 
