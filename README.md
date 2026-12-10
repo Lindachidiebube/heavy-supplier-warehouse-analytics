@@ -17,7 +17,7 @@ Warehouses and supply-chain teams often operate reactively, relying on manual re
 ## How the work is done
 
 - KPIs and analysis questions are proposed first; tasks are then chosen to answer them.
-- Every KPI goes through an 8-check verification (nulls, cross-method confirmation, row-gap explanation, totals reconciliation, re-derivation three ways, distribution and bias, date coverage, manual spot-check).
+- Every KPI goes through an 8-check verification, adapted to that KPI. Examples are checks for nulls, a second method, totals reconciliation, outliers and distribution, date coverage and a manual spot-check.
 - Every KPI write-up has the same sections: Definition, Methodology, Verification Log, Data Quality Notes, Business Interpretation.
 - Each KPI is uploaded as soon as it is finished, and each week ends with sprint notes.
 
