@@ -27,6 +27,8 @@ Warehouses and supply-chain teams often operate reactively, relying on manual re
 - `week-XX/docs/` KPI write-ups and documentation
 - `week-XX/notebooks/` verification notebooks (Google Colab, Python and pandas)
 - `week-XX/sprint_notes/` weekly sprint notes
+- `week-11/dashboards/` the Power BI file and the dashboard screenshots
+- `week-12/presentation/` the final presentation (PDF and PowerPoint)
 
 ## Progress by week
 
@@ -61,7 +63,7 @@ No KPIs were built in Week 1. The week was spent checking whether the data can b
 |---|---|---|---|
 | 1 | Stock Accumulation Ratio | Only about 5 to 6% of the stock delivered has been sold, so stock arrives far faster than it sells | [KPI 01](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-02/docs/KPI%2001%20stock%20accumulation%20ratio.md) |
 | 2 | Data Integrity Rate | Duplicate IDs affect 2.18% of invoice rows and 2.09% of payment rows | [KPI 02](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-02/docs/KPI%2002%20data%20integrity%20rate.md) |
-| 3 | Unpaid Invoice Rate | 10.19% of invoices are Unpaid and 20.30% are Partially Paid, so 30.49% are not fully collected | [KPI 03](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-02/docs/KPI%2003%20unpaid%20invoice%20rate.md) |
+| 3 | Unpaid Invoice Rate | 10.19% of invoices are Unpaid and 20.30% are Partially Paid, so about 30.5% are not fully collected | [KPI 03](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-02/docs/KPI%2003%20unpaid%20invoice%20rate.md) |
 | 4 | Late Payment Rate | 41.50% of payments arrive after the due date, typically about 17 days late (median); Chennai is highest at 48.61% | [KPI 04](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-02/docs/KPI%2004%20late%20payment%20rate.md) |
 
 Read together, the Week 2 results point to a compounding risk: capital is tied up in stock that sells slowly, while a large share of billed revenue is slow to arrive or not fully collected.
@@ -262,7 +264,7 @@ Week 12 was the final week. No new KPIs were built. The 22 verified KPIs from th
 | Inventory optimisation | Pause new purchase orders for all 180 product-branch pairs | 5, 8, 9, 10, 18, 19 |
 | Warehouse improvement | Record every order line in the stock ledger and reverse cancelled-order movements | 11, 12, 20, 21 |
 | Supplier strategy | Replace the stored reliability score with measured late share and real wait | 13, 19 |
-| Customer retention | Contact the 28 valuable customers who have gone quiet | 14, 15, 17 |
+| Customer retention | Contact the 28 valuable customers who have been silent for more than twice their usual gap | 14, 15, 17 |
 | Cost reduction and cash | Collect the oldest unpaid invoices first | 3, 4, 10, 16 |
 | Operational efficiency | Review each branch by its risk profile every month | 20, 21, 22 |
 
