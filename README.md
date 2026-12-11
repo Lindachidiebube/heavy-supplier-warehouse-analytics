@@ -256,6 +256,7 @@ Week 12 was the final week. No new KPIs were built. The 22 verified KPIs from th
 | [Strategy and Recommendations.md](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/docs/Strategy%20and%20Recommendations.md) | Six themes (inventory optimisation, warehouse improvement, supplier strategy, customer retention, cost reduction and cash, operational efficiency). Each has what the KPI results show, with the KPI named after every statement, and what to do. It also has an order of work and a Limits section |
 | [Final Presentation.pdf](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final%20Presentation.pdf) | 8 slides: the problem, how the work was done, one slide for each of the five dashboard pages, and the first action for each theme |
 | [Final Presentation.pptx](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/presentation/Final%20Presentation.pptx) | The same presentation as a PowerPoint file |
+| [Week12 Python Dashboard.ipynb](https://github.com/Lindachidiebube/heavy-supplier-warehouse-analytics/blob/main/week-12/notebooks/Week12%20Python%20Dashboard.ipynb) | The five dashboard pages built again in Python in Google Colab, reading the same 67 csv files. Every card number and chart was checked against the Power BI dashboard |
 
 **First action for each theme**
 
